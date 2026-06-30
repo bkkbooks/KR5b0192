@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5b0192/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5b0192/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金籙齋投簡儀
+  date: '2015-08-29 00:12:25.827646'
+  source:
+    repository: kanripo
+    path: KR5b0192
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0192_000-ZTDZ.yaml, hash: 'sha256:2b1a41b248c3e5dd382f6d7be207ff1dc20486c12ca7374480458b988e9947bd'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0192_000-ZTDZ.markers.yaml, hash: 'sha256:7e2522d52739e5495721abebbeaf75aec268f45a17d1c5b5fd47d7f113181c61'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0192_SJB_000-090131a
+    span:
+    - body
+    - 0
+    - 2699
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:0e06e6c4b86c03a8075a8d93577739b2fbda5b39774e9af24ceb40dd10ef3b62
